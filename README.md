@@ -1,5 +1,7 @@
 # Synthetic Support Ticket Generator
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raghu619/synthetic-ticket-generator/blob/main/synthetic_ticket_generator.ipynb)
+
 Generate synthetic customer support tickets using two models side by side: a frontier model (OpenAI GPT-4o-mini) and an open model (Llama 3.2 3B Instruct, 4-bit quantized). Built with a Gradio UI on Google Colab (free T4).
 
 ## Why synthetic data
